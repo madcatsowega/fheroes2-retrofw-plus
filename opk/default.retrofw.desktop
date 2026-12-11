@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=fheroes2+
+Comment=Heroes of Might and Magic II (1.1.18 SDL2)
+Exec=fheroes2.sh
+Icon=fheroes2
+Categories=games;
+Terminal=false
+Type=Application
+StartupNotify=true

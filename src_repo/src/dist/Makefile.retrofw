@@ -1,0 +1,11 @@
+SDK := /home/sean/retrofw-dev/sdk-2.3
+SYSROOT := $(SDK)/mipsel-RetroFW-linux-uclibc/sysroot
+
+CC := $(SDK)/bin/mipsel-linux-gcc
+CXX := $(SDK)/bin/mipsel-linux-g++
+AR := $(SDK)/bin/mipsel-linux-ar
+
+CCFLAGS := $(CCFLAGS) -mips32 -march=mips32 -mhard-float -mno-mips16 -mplt -mno-shared
+CCFLAGS_FH2 := -DTARGET_RETROFW
+SDL_FLAGS := -I$(SYSROOT)/usr/include/SDL2 -D_REENTRANT
+SDL_LIBS := -L$(SYSROOT)/usr/lib -lSDL2_mixer -lSDL2 -latomic

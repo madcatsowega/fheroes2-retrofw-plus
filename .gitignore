@@ -1,0 +1,5 @@
+*.o
+*.d
+*.opk
+opk/fheroes2
+src_repo/src/dist/fheroes2/fheroes2
