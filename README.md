@@ -72,3 +72,9 @@ Package with `mksquashfs opk fheroes2-plus.opk -all-root -noappend -no-exports -
 
 - Upstream engine: [**ihhub/fheroes2**](https://github.com/ihhub/fheroes2), licensed under **GPL-2.0**.
 - *Heroes of Might and Magic II* is a trademark of Ubisoft Entertainment; no copyrighted game assets are distributed here.
+
+---
+
+## About This Project
+
+This is a personal hobby project built for my own RS-97 Plus using AI-assisted workflows, with all features and builds tested on real hardware. I'm sharing it as-is in case others find it useful, but I'm not accepting pull requests or providing ongoing support / issue triage. Feel free to fork the repository and adapt it however you like!
